@@ -160,8 +160,7 @@ The test score is better than the CV estimate, most likely because the test set 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/<your-username>/<your-repo>.git
-   cd <your-repo>
+   git clone https://github.com/TekMasterSciences/us-medical-insurance-analysis.git
    ```
 
 2. **Install dependencies**
@@ -183,7 +182,3 @@ The test score is better than the CV estimate, most likely because the test set 
 - **Matplotlib**, **Seaborn**: visualisation
 - **scikit-learn**: pipelines, preprocessing, regression models, cross-validation and evaluation
 - **Jupyter**: notebooks
-
-## Author
-
-<!-- TODO: add your name, LinkedIn / portfolio link, and licence. -->
