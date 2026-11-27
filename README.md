@@ -82,6 +82,28 @@ From the exploratory analysis (Notebook 02), ordered by importance:
 6. **Number of children shows no consistent relationship** with charges, and the 4- and 5-children groups are too small (25 and 18 records) to draw conclusions.
 7. **Charges are right-skewed**, so both mean and median are reported throughout.
 
+### Selected visualisations
+
+**Smoking separates charges into distinct bands.** Plotted by sex, charges form three bands that sex does not explain; coloured by smoker status, the bottom band is almost entirely non-smokers and the top band almost entirely smokers.
+
+<p align="center">
+  <img src="images/age_vs_charges_by_sex.png" alt="Insurance charges vs age, coloured by sex" width="48%">
+  <img src="images/age_vs_charges_by_smoker.png" alt="Insurance charges vs age, coloured by smoker status" width="48%">
+</p>
+
+**BMI matters mainly for smokers, with a step near BMI 30.** Non-smokers stay roughly flat across the BMI range, while smokers jump to the top charge band at BMI 30 and above. The same step appears for both sexes, so sex does not change the BMI relationship.
+
+<p align="center">
+  <img src="images/bmi_vs_charges_by_smoker.png" alt="Insurance charges vs BMI, coloured by smoker status" width="48%">
+  <img src="images/bmi_vs_charges_by_sex.png" alt="Insurance charges vs BMI, coloured by sex" width="48%">
+</p>
+
+**Region shows only small differences.** Medians are close across the four regions and the boxes overlap heavily; the southeast's higher mean comes from its upper tail.
+
+<p align="center">
+  <img src="images/charges_by_region.png" alt="Boxplot of insurance charges by region" width="60%">
+</p>
+
 ## Modelling Results
 
 **Features used:** `age`, `bmi`, `smoker` (selected from the EDA findings; `sex`, `region` and `no_of_children` were excluded).
@@ -146,6 +168,7 @@ The test score is better than the CV estimate, most likely because the test set 
 │   │   └── insurance.csv                # original data (never modified)
 │   └── cleaned/
 │       └── insurance_cleaned.csv        # output of notebook 01
+├── images/                              # figures from notebook 02, used in this README
 ├── notebooks/
 │   ├── 01_data_inspection_and_preparation.ipynb
 │   ├── 02_exploratory_data_analysis.ipynb
@@ -160,7 +183,7 @@ The test score is better than the CV estimate, most likely because the test set 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/<your-username>/<your-repo>.git
+   git clone https://github.com/TekMasterSciences/us-medical-insurance-analysis.git
    cd <your-repo>
    ```
 
@@ -183,7 +206,3 @@ The test score is better than the CV estimate, most likely because the test set 
 - **Matplotlib**, **Seaborn**: visualisation
 - **scikit-learn**: pipelines, preprocessing, regression models, cross-validation and evaluation
 - **Jupyter**: notebooks
-
-## Author
-
-<!-- TODO: add your name, LinkedIn / portfolio link, and licence. -->
